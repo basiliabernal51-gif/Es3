@@ -2385,3 +2385,54 @@ http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=2163798&ext
 http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=2163797&extension=ts&play_token=4KuoSmTpjM
 #EXTINF:-1 tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="ES| DAZN BALONCESTO ᴿᴬᵂ",ES| DAZN BALONCESTO 3 ᴿᴬᵂ
 http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=2163796&extension=ts&play_token=38WPsQOZ94
+#EXTINF:-1 tvg-logo="http://103.176.90.95/images/119008.png" group-title="ES| MOVISTAR DEPORTES",ES| M.DEPORTES HEVC
+http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=119008&extension=ts&play_token=7C28ZXgimr
+#EXTINF:-1 tvg-logo="http://103.176.90.95/images/1510758.png" group-title="ES| MOVISTAR DEPORTES",ES| M.DEPORTES FHD
+http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=1510758&extension=ts&play_token=3c5ajQygKX
+#EXTINF:-1 tvg-logo="http://103.176.90.95/images/119009.png" group-title="ES| MOVISTAR DEPORTES",ES| M.DEPORTES 1 HEVC
+http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=119009&extension=ts&play_token=pKSt4K06pk
+#EXTINF:-1 tvg-logo="http://103.176.90.95/images/1510698.png" group-title="ES| MOVISTAR DEPORTES",ES| M.DEPORTES 1 FHD
+http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=1510698&extension=ts&play_token=mLPerSBAVQ
+#EXTINF:-1 tvg-logo="http://103.176.90.95/images/1510699.png" group-title="ES| MOVISTAR DEPORTES",ES| M.DEPORTES 2 FHD
+http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=1510699&extension=ts&play_token=I7RY6RZVH7
+#EXTINF:-1 tvg-logo="http://103.176.90.95/images/1510701.png" group-title="ES| MOVISTAR DEPORTES",ES| M.DEPORTES 3 FHD [LIVEEVENT]
+http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=1510701&extension=ts&play_token=o7763Pmro9
+#EXTINF:-1 tvg-logo="http://103.176.90.95/images/1510703.png" group-title="ES| MOVISTAR DEPORTES",ES| M.DEPORTES 4 FHD [LIVEEVENT]
+http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=1510703&extension=ts&play_token=i0tvnv17Mc
+#EXTINF:-1 tvg-logo="http://103.176.90.95/images/1510705.png" group-title="ES| MOVISTAR DEPORTES",ES| M.DEPORTES 5 FHD [LIVEEVENT]
+http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=1510705&extension=ts&play_token=w7022SlMkl
+#EXTINF:-1 tvg-logo="" group-title="ES| MOVISTAR DEPORTES",##### MOVISTAR DEPORTES HD #####
+http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=1548438&extension=ts&play_token=XAdiuwOtKK
+#EXTINF:-1 tvg-logo="http://103.176.90.95/images/107577.png" group-title="ES| MOVISTAR DEPORTES",ES| M.DEPORTES HD
+http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=107577&extension=ts&play_token=RvB5Nqb75v
+#EXTINF:-1 tvg-logo="http://103.176.90.95/images/107580.png" group-title="ES| MOVISTAR DEPORTES",ES| M.DEPORTES 1 HD
+http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=107580&extension=ts&play_token=0zOhzC9m0E
+#EXTINF:-1 tvg-logo="http://103.176.90.95/images/1510700.png" group-title="ES| MOVISTAR DEPORTES",ES| M.DEPORTES 2 HD
+http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=1510700&extension=ts&play_token=5hMAj4FI42
+#EXTINF:-1 tvg-logo="http://103.176.90.95/images/1510702.png" group-title="ES| MOVISTAR DEPORTES",ES| M.DEPORTES 3 HD [LIVEEVENT]
+http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=1510702&extension=ts&play_token=gdEf8DA58n
+#EXTINF:-1 tvg-logo="http://103.176.90.95/images/1510704.png" group-title="ES| MOVISTAR DEPORTES",ES| M.DEPORTES 4 HD [LIVEEVENT]
+http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=1510704&extension=ts&play_token=H7jJGulJIc
+#EXTINF:-1 tvg-logo="http://103.176.90.95/images/1510706.png" group-title="ES| MOVISTAR DEPORTES",ES| M.DEPORTES 5 HD [LIVEEVENT]
+http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=1510706&extension=ts&play_token=m7nMGabo5r
+#EXTINF:-1 tvg-logo="http://103.176.90.95/images/1510707.png" group-title="ES| MOVISTAR DEPORTES",ES| M.DEPORTES 6 HD [LIVEEVENT]
+http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=1510707&extension=ts&play_token=IUPyUQYrbh
+#EXTINF:-1 tvg-logo="http://103.176.90.95/images/1510708.png" group-title="ES| MOVISTAR DEPORTES",ES| M.DEPORTES 7 HD [LIVEEVENT]
+http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=1510708&extension=ts&play_token=QYXbc3aV2e
+#EXTINF:-1 tvg-logo="" group-title="ES| MOVISTAR DEPORTES",##### MOVISTAR DEPORTES SD #####
+http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=1548436&extension=ts&play_token=ZFRUo3BqQL
+#EXTINF:-1 tvg-logo="http://103.176.90.95/images/107546.png" group-title="ES| MOVISTAR DEPORTES",ES| M.DEPORTES SD
+http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=107546&extension=ts&play_token=iPR62lrFT4
+#EXTINF:-1 tvg-logo="http://103.176.90.95/images/107579.png" group-title="ES| MOVISTAR DEPORTES",ES| M.DEPORTES 2 SD
+http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=107579&extension=ts&play_token=DcWvoLU1pK
+#EXTINF:-1 tvg-logo="http://103.176.90.95/images/107578.png" group-title="ES| MOVISTAR DEPORTES",ES| M.DEPORTES 3 SD [LIVEEVENT]
+http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=107578&extension=ts&play_token=SBc0IlEv8v
+#EXTINF:-1 tvg-logo="http://103.176.90.95/images/107581.png" group-title="ES| MOVISTAR DEPORTES",ES| M.DEPORTES 4 SD [LIVEEVENT]
+http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=107581&extension=ts&play_token=LLvFesnX9p
+#EXTINF:-1 tvg-logo="http://103.176.90.95/images/107582.png" group-title="ES| MOVISTAR DEPORTES",ES| M.DEPORTES 5 SD [LIVEEVENT]
+http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=107582&extension=ts&play_token=s6osBRC5IB
+#EXTINF:-1 tvg-logo="http://103.176.90.95/images/107583.png" group-title="ES| MOVISTAR DEPORTES",ES| M.DEPORTES 6 SD [LIVEEVENT]
+http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=107583&extension=ts&play_token=IRo9BmQ7C4
+#EXTINF:-1 tvg-logo="http://103.176.90.95/images/107584.png" group-title="ES| MOVISTAR DEPORTES",ES| M.DEPORTES 7 SD [LIVEEVENT]
+http://innovationtv.eu:80/play/live.php?mac=00:1A:79:5E:1E:0E&stream=107584&extension=ts&play_token=NCQUxa16Ri
+#EXTINF:-1 tvg-logo="http://103.176.90.95/images/1547280.png" group-title="ES| MOVISTAR DEPORTES",ES| M.DEPORTES 8 SD (SOLO EVENTOS)
